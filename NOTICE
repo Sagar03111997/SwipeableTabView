@@ -1,0 +1,3 @@
+License scope: the MIT license covers the new Swift package (Package.swift,
+Sources/, Tests/), the new Examples/, README.md, and project configuration.
+It does not grant a license to the pre-existing CustomScrollableTabs/ demo.
